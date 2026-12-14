@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitob Olami — kitob do‘koni</title>
+<meta name="description" content="Kitob Olami: o‘zbek va jahon adabiyoti, bolalar kitoblari, biznes, tarix va ilm-fan kitoblari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#kitoblar" class="brand">📚 Kitob Olami</a>
+  <nav class="menu">
+    <a href="#kitoblar" data-link>Kitoblar</a>
+    <a href="#boglanish" data-link>Bog‘lanish</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-in">
+    <h1>Har bir kitob — yangi dunyo</h1>
+    <p>O‘zbek va jahon adabiyoti, bolalar kitoblari, biznes, tarix va ilm-fan. Sevimli kitobingizni toping va buyurtma bering.</p>
+    <div class="search"><input id="q" type="search" placeholder="Kitob yoki muallif nomini yozing..." aria-label="Qidiruv" autocomplete="off"></div>
+    <div class="hero-stats"><div><b>54</b><span>ta kitob</span></div><div><b>6</b><span>ta bo‘lim</span></div></div>
+  </div>
+</section>
+
+<section class="section" id="kitoblar">
+  <div class="container">
+    <h2>Kitoblar</h2>
+    <div class="tools">
+      <div class="chips" id="chips">
+        <button class="chip active" type="button" data-cat="all">Hammasi</button>
+        <button class="chip" type="button" data-cat="O‘zbek adabiyoti">O‘zbek adabiyoti</button>
+        <button class="chip" type="button" data-cat="Jahon adabiyoti">Jahon adabiyoti</button>
+        <button class="chip" type="button" data-cat="Bolalar uchun">Bolalar uchun</button>
+        <button class="chip" type="button" data-cat="Biznes va rivojlanish">Biznes va rivojlanish</button>
+        <button class="chip" type="button" data-cat="Tarix va falsafa">Tarix va falsafa</button>
+        <button class="chip" type="button" data-cat="Ilm-fan">Ilm-fan</button>
+      </div>
+      <label class="sort">Saralash:
+        <select id="sort"><option value="default">Odatiy tartib</option><option value="asc">Narx: arzondan qimmatga</option><option value="desc">Narx: qimmatdan arzonga</option><option value="az">Nomi: A–Z</option></select>
+      </label>
+    </div>
+    <p class="count" id="count">54 ta kitob</p>
+    <div class="grid" id="grid">
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="55000" data-title="o‘tkan kunlar" data-author="abdulla qodiriy">
+        <div class="cover" style="--c1:#14365d;--c2:#2a6f97"><span class="cv-tag">O‘zbek adabiyoti</span><strong>O‘tkan kunlar</strong><em>Abdulla Qodiriy</em></div>
+        <div class="info"><h3>O‘tkan kunlar</h3><p class="author">Abdulla Qodiriy</p>
+          <div class="row"><span class="price">55 000 so‘m</span><button class="buy" type="button" data-book="O‘tkan kunlar">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="45000" data-title="mehrobdan chayon" data-author="abdulla qodiriy">
+        <div class="cover" style="--c1:#5b1a2c;--c2:#a63d58"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Mehrobdan chayon</strong><em>Abdulla Qodiriy</em></div>
+        <div class="info"><h3>Mehrobdan chayon</h3><p class="author">Abdulla Qodiriy</p>
+          <div class="row"><span class="price">45 000 so‘m</span><button class="buy" type="button" data-book="Mehrobdan chayon">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="60000" data-title="kecha va kunduz" data-author="cho‘lpon">
+        <div class="cover" style="--c1:#1d4d3a;--c2:#3f8f6b"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Kecha va kunduz</strong><em>Cho‘lpon</em></div>
+        <div class="info"><h3>Kecha va kunduz</h3><p class="author">Cho‘lpon</p>
+          <div class="row"><span class="price">60 000 so‘m</span><button class="buy" type="button" data-book="Kecha va kunduz">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="30000" data-title="shum bola" data-author="g‘afur g‘ulom">
+        <div class="cover" style="--c1:#4a2c7a;--c2:#8a5cc4"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Shum bola</strong><em>G‘afur G‘ulom</em></div>
+        <div class="info"><h3>Shum bola</h3><p class="author">G‘afur G‘ulom</p>
+          <div class="row"><span class="price">30 000 so‘m</span><button class="buy" type="button" data-book="Shum bola">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="35000" data-title="sariq devni minib" data-author="xudoyberdi to‘xtaboyev">
+        <div class="cover" style="--c1:#14365d;--c2:#2a6f97"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Sariq devni minib</strong><em>Xudoyberdi To‘xtaboyev</em></div>
+        <div class="info"><h3>Sariq devni minib</h3><p class="author">Xudoyberdi To‘xtaboyev</p>
+          <div class="row"><span class="price">35 000 so‘m</span><button class="buy" type="button" data-book="Sariq devni minib">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="50000" data-title="ikki eshik orasi" data-author="o‘tkir hoshimov">
+        <div class="cover" style="--c1:#5b1a2c;--c2:#a63d58"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Ikki eshik orasi</strong><em>O‘tkir Hoshimov</em></div>
+        <div class="info"><h3>Ikki eshik orasi</h3><p class="author">O‘tkir Hoshimov</p>
+          <div class="row"><span class="price">50 000 so‘m</span><button class="buy" type="button" data-book="Ikki eshik orasi">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="45000" data-title="dunyoning ishlari" data-author="o‘tkir hoshimov">
+        <div class="cover" style="--c1:#1d4d3a;--c2:#3f8f6b"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Dunyoning ishlari</strong><em>O‘tkir Hoshimov</em></div>
+        <div class="info"><h3>Dunyoning ishlari</h3><p class="author">O‘tkir Hoshimov</p>
+          <div class="row"><span class="price">45 000 so‘m</span><button class="buy" type="button" data-book="Dunyoning ishlari">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="65000" data-title="yulduzli tunlar" data-author="pirimqul qodirov">
+        <div class="cover" style="--c1:#4a2c7a;--c2:#8a5cc4"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Yulduzli tunlar</strong><em>Pirimqul Qodirov</em></div>
+        <div class="info"><h3>Yulduzli tunlar</h3><p class="author">Pirimqul Qodirov</p>
+          <div class="row"><span class="price">65 000 so‘m</span><button class="buy" type="button" data-book="Yulduzli tunlar">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="O‘zbek adabiyoti" data-price="70000" data-title="boburnoma" data-author="zahiriddin muhammad bobur">
+        <div class="cover" style="--c1:#14365d;--c2:#2a6f97"><span class="cv-tag">O‘zbek adabiyoti</span><strong>Boburnoma</strong><em>Zahiriddin Muhammad Bobur</em></div>
+        <div class="info"><h3>Boburnoma</h3><p class="author">Zahiriddin Muhammad Bobur</p>
+          <div class="row"><span class="price">70 000 so‘m</span><button class="buy" type="button" data-book="Boburnoma">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="40000" data-title="kichkina shahzoda" data-author="antuan de sent-ekzyuperi">
+        <div class="cover" style="--c1:#7a2e0e;--c2:#d1782f"><span class="cv-tag">Jahon adabiyoti</span><strong>Kichkina shahzoda</strong><em>Antuan de Sent-Ekzyuperi</em></div>
+        <div class="info"><h3>Kichkina shahzoda</h3><p class="author">Antuan de Sent-Ekzyuperi</p>
+          <div class="row"><span class="price">40 000 so‘m</span><button class="buy" type="button" data-book="Kichkina shahzoda">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="48000" data-title="alkimyogar" data-author="paulo koelo">
+        <div class="cover" style="--c1:#1c2b4a;--c2:#4a6fa5"><span class="cv-tag">Jahon adabiyoti</span><strong>Alkimyogar</strong><em>Paulo Koelo</em></div>
+        <div class="info"><h3>Alkimyogar</h3><p class="author">Paulo Koelo</p>
+          <div class="row"><span class="price">48 000 so‘m</span><button class="buy" type="button" data-book="Alkimyogar">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="85000" data-title="jinoyat va jazo" data-author="fyodor dostoyevskiy">
+        <div class="cover" style="--c1:#3d3d3d;--c2:#8a8a8a"><span class="cv-tag">Jahon adabiyoti</span><strong>Jinoyat va jazo</strong><em>Fyodor Dostoyevskiy</em></div>
+        <div class="info"><h3>Jinoyat va jazo</h3><p class="author">Fyodor Dostoyevskiy</p>
+          <div class="row"><span class="price">85 000 so‘m</span><button class="buy" type="button" data-book="Jinoyat va jazo">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="130000" data-title="urush va tinchlik" data-author="lev tolstoy">
+        <div class="cover" style="--c1:#0f4c5c;--c2:#2c9aa8"><span class="cv-tag">Jahon adabiyoti</span><strong>Urush va tinchlik</strong><em>Lev Tolstoy</em></div>
+        <div class="info"><h3>Urush va tinchlik</h3><p class="author">Lev Tolstoy</p>
+          <div class="row"><span class="price">130 000 so‘m</span><button class="buy" type="button" data-book="Urush va tinchlik">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="55000" data-title="1984" data-author="jorj oruell">
+        <div class="cover" style="--c1:#7a2e0e;--c2:#d1782f"><span class="cv-tag">Jahon adabiyoti</span><strong>1984</strong><em>Jorj Oruell</em></div>
+        <div class="info"><h3>1984</h3><p class="author">Jorj Oruell</p>
+          <div class="row"><span class="price">55 000 so‘m</span><button class="buy" type="button" data-book="1984">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="32000" data-title="jamila" data-author="chingiz aytmatov">
+        <div class="cover" style="--c1:#1c2b4a;--c2:#4a6fa5"><span class="cv-tag">Jahon adabiyoti</span><strong>Jamila</strong><em>Chingiz Aytmatov</em></div>
+        <div class="info"><h3>Jamila</h3><p class="author">Chingiz Aytmatov</p>
+          <div class="row"><span class="price">32 000 so‘m</span><button class="buy" type="button" data-book="Jamila">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="38000" data-title="oq kema" data-author="chingiz aytmatov">
+        <div class="cover" style="--c1:#3d3d3d;--c2:#8a8a8a"><span class="cv-tag">Jahon adabiyoti</span><strong>Oq kema</strong><em>Chingiz Aytmatov</em></div>
+        <div class="info"><h3>Oq kema</h3><p class="author">Chingiz Aytmatov</p>
+          <div class="row"><span class="price">38 000 so‘m</span><button class="buy" type="button" data-book="Oq kema">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="62000" data-title="martin iden" data-author="jek london">
+        <div class="cover" style="--c1:#0f4c5c;--c2:#2c9aa8"><span class="cv-tag">Jahon adabiyoti</span><strong>Martin Iden</strong><em>Jek London</em></div>
+        <div class="info"><h3>Martin Iden</h3><p class="author">Jek London</p>
+          <div class="row"><span class="price">62 000 so‘m</span><button class="buy" type="button" data-book="Martin Iden">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Jahon adabiyoti" data-price="58000" data-title="sherlok xolms" data-author="artur konan doyl">
+        <div class="cover" style="--c1:#7a2e0e;--c2:#d1782f"><span class="cv-tag">Jahon adabiyoti</span><strong>Sherlok Xolms</strong><em>Artur Konan Doyl</em></div>
+        <div class="info"><h3>Sherlok Xolms</h3><p class="author">Artur Konan Doyl</p>
+          <div class="row"><span class="price">58 000 so‘m</span><button class="buy" type="button" data-book="Sherlok Xolms">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="22000" data-title="zumrad va qimmat" data-author="xalq ertagi">
+        <div class="cover" style="--c1:#d1495b;--c2:#f08a5d"><span class="cv-tag">Bolalar uchun</span><strong>Zumrad va Qimmat</strong><em>Xalq ertagi</em></div>
+        <div class="info"><h3>Zumrad va Qimmat</h3><p class="author">Xalq ertagi</p>
+          <div class="row"><span class="price">22 000 so‘m</span><button class="buy" type="button" data-book="Zumrad va Qimmat">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="28000" data-title="alpomish" data-author="xalq dostoni">
+        <div class="cover" style="--c1:#2a9d8f;--c2:#8bd3c7"><span class="cv-tag">Bolalar uchun</span><strong>Alpomish</strong><em>Xalq dostoni</em></div>
+        <div class="info"><h3>Alpomish</h3><p class="author">Xalq dostoni</p>
+          <div class="row"><span class="price">28 000 so‘m</span><button class="buy" type="button" data-book="Alpomish">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="42000" data-title="robinzon kruzo" data-author="daniel defo">
+        <div class="cover" style="--c1:#e9a820;--c2:#f6d365"><span class="cv-tag">Bolalar uchun</span><strong>Robinzon Kruzo</strong><em>Daniel Defo</em></div>
+        <div class="info"><h3>Robinzon Kruzo</h3><p class="author">Daniel Defo</p>
+          <div class="row"><span class="price">42 000 so‘m</span><button class="buy" type="button" data-book="Robinzon Kruzo">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="40000" data-title="tom soyerning sarguzashtlari" data-author="mark tven">
+        <div class="cover" style="--c1:#6a4c93;--c2:#b392d6"><span class="cv-tag">Bolalar uchun</span><strong>Tom Soyerning sarguzashtlari</strong><em>Mark Tven</em></div>
+        <div class="info"><h3>Tom Soyerning sarguzashtlari</h3><p class="author">Mark Tven</p>
+          <div class="row"><span class="price">40 000 so‘m</span><button class="buy" type="button" data-book="Tom Soyerning sarguzashtlari">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="95000" data-title="garri potter va falsafa toshi" data-author="dj. k. rouling">
+        <div class="cover" style="--c1:#d1495b;--c2:#f08a5d"><span class="cv-tag">Bolalar uchun</span><strong>Garri Potter va falsafa toshi</strong><em>Dj. K. Rouling</em></div>
+        <div class="info"><h3>Garri Potter va falsafa toshi</h3><p class="author">Dj. K. Rouling</p>
+          <div class="row"><span class="price">95 000 so‘m</span><button class="buy" type="button" data-book="Garri Potter va falsafa toshi">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="75000" data-title="ming bir kecha" data-author="xalq og‘zaki ijodi">
+        <div class="cover" style="--c1:#2a9d8f;--c2:#8bd3c7"><span class="cv-tag">Bolalar uchun</span><strong>Ming bir kecha</strong><em>Xalq og‘zaki ijodi</em></div>
+        <div class="info"><h3>Ming bir kecha</h3><p class="author">Xalq og‘zaki ijodi</p>
+          <div class="row"><span class="price">75 000 so‘m</span><button class="buy" type="button" data-book="Ming bir kecha">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="34000" data-title="pinokkio" data-author="karlo kollodi">
+        <div class="cover" style="--c1:#e9a820;--c2:#f6d365"><span class="cv-tag">Bolalar uchun</span><strong>Pinokkio</strong><em>Karlo Kollodi</em></div>
+        <div class="info"><h3>Pinokkio</h3><p class="author">Karlo Kollodi</p>
+          <div class="row"><span class="price">34 000 so‘m</span><button class="buy" type="button" data-book="Pinokkio">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="36000" data-title="aka-uka grimmlar ertaklari" data-author="aka-uka grimmlar">
+        <div class="cover" style="--c1:#6a4c93;--c2:#b392d6"><span class="cv-tag">Bolalar uchun</span><strong>Aka-uka Grimmlar ertaklari</strong><em>Aka-uka Grimmlar</em></div>
+        <div class="info"><h3>Aka-uka Grimmlar ertaklari</h3><p class="author">Aka-uka Grimmlar</p>
+          <div class="row"><span class="price">36 000 so‘m</span><button class="buy" type="button" data-book="Aka-uka Grimmlar ertaklari">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Bolalar uchun" data-price="30000" data-title="qor malikasi" data-author="xans kristian andersen">
+        <div class="cover" style="--c1:#d1495b;--c2:#f08a5d"><span class="cv-tag">Bolalar uchun</span><strong>Qor malikasi</strong><em>Xans Kristian Andersen</em></div>
+        <div class="info"><h3>Qor malikasi</h3><p class="author">Xans Kristian Andersen</p>
+          <div class="row"><span class="price">30 000 so‘m</span><button class="buy" type="button" data-book="Qor malikasi">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="78000" data-title="atom odatlar" data-author="jeyms klir">
+        <div class="cover" style="--c1:#0b3d2e;--c2:#2f9e6b"><span class="cv-tag">Biznes va rivojlanish</span><strong>Atom odatlar</strong><em>Jeyms Klir</em></div>
+        <div class="info"><h3>Atom odatlar</h3><p class="author">Jeyms Klir</p>
+          <div class="row"><span class="price">78 000 so‘m</span><button class="buy" type="button" data-book="Atom odatlar">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="65000" data-title="boy ota, kambag‘al ota" data-author="robert kiyosaki">
+        <div class="cover" style="--c1:#1d3557;--c2:#457b9d"><span class="cv-tag">Biznes va rivojlanish</span><strong>Boy ota, kambag‘al ota</strong><em>Robert Kiyosaki</em></div>
+        <div class="info"><h3>Boy ota, kambag‘al ota</h3><p class="author">Robert Kiyosaki</p>
+          <div class="row"><span class="price">65 000 so‘m</span><button class="buy" type="button" data-book="Boy ota, kambag‘al ota">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="60000" data-title="fikrla va boyib ket" data-author="napoleon xill">
+        <div class="cover" style="--c1:#7f1d1d;--c2:#d9534f"><span class="cv-tag">Biznes va rivojlanish</span><strong>Fikrla va boyib ket</strong><em>Napoleon Xill</em></div>
+        <div class="info"><h3>Fikrla va boyib ket</h3><p class="author">Napoleon Xill</p>
+          <div class="row"><span class="price">60 000 so‘m</span><button class="buy" type="button" data-book="Fikrla va boyib ket">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="58000" data-title="do‘st orttirish san’ati" data-author="deyl karnegi">
+        <div class="cover" style="--c1:#222;--c2:#e9a820"><span class="cv-tag">Biznes va rivojlanish</span><strong>Do‘st orttirish san’ati</strong><em>Deyl Karnegi</em></div>
+        <div class="info"><h3>Do‘st orttirish san’ati</h3><p class="author">Deyl Karnegi</p>
+          <div class="row"><span class="price">58 000 so‘m</span><button class="buy" type="button" data-book="Do‘st orttirish san’ati">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="85000" data-title="yetti odat" data-author="stiven kovi">
+        <div class="cover" style="--c1:#0b3d2e;--c2:#2f9e6b"><span class="cv-tag">Biznes va rivojlanish</span><strong>Yetti odat</strong><em>Stiven Kovi</em></div>
+        <div class="info"><h3>Yetti odat</h3><p class="author">Stiven Kovi</p>
+          <div class="row"><span class="price">85 000 so‘m</span><button class="buy" type="button" data-book="Yetti odat">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="90000" data-title="tez va sekin fikrlash" data-author="daniel kaneman">
+        <div class="cover" style="--c1:#1d3557;--c2:#457b9d"><span class="cv-tag">Biznes va rivojlanish</span><strong>Tez va sekin fikrlash</strong><em>Daniel Kaneman</em></div>
+        <div class="info"><h3>Tez va sekin fikrlash</h3><p class="author">Daniel Kaneman</p>
+          <div class="row"><span class="price">90 000 so‘m</span><button class="buy" type="button" data-book="Tez va sekin fikrlash">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="70000" data-title="noldan bittagacha" data-author="piter til">
+        <div class="cover" style="--c1:#7f1d1d;--c2:#d9534f"><span class="cv-tag">Biznes va rivojlanish</span><strong>Noldan bittagacha</strong><em>Piter Til</em></div>
+        <div class="info"><h3>Noldan bittagacha</h3><p class="author">Piter Til</p>
+          <div class="row"><span class="price">70 000 so‘m</span><button class="buy" type="button" data-book="Noldan bittagacha">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="72000" data-title="pul psixologiyasi" data-author="morgan xauzel">
+        <div class="cover" style="--c1:#222;--c2:#e9a820"><span class="cv-tag">Biznes va rivojlanish</span><strong>Pul psixologiyasi</strong><em>Morgan Xauzel</em></div>
+        <div class="info"><h3>Pul psixologiyasi</h3><p class="author">Morgan Xauzel</p>
+          <div class="row"><span class="price">72 000 so‘m</span><button class="buy" type="button" data-book="Pul psixologiyasi">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Biznes va rivojlanish" data-price="68000" data-title="chuqur ish" data-author="kal nyuport">
+        <div class="cover" style="--c1:#0b3d2e;--c2:#2f9e6b"><span class="cv-tag">Biznes va rivojlanish</span><strong>Chuqur ish</strong><em>Kal Nyuport</em></div>
+        <div class="info"><h3>Chuqur ish</h3><p class="author">Kal Nyuport</p>
+          <div class="row"><span class="price">68 000 so‘m</span><button class="buy" type="button" data-book="Chuqur ish">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="50000" data-title="temur tuzuklari" data-author="amir temur">
+        <div class="cover" style="--c1:#4a3416;--c2:#a8742f"><span class="cv-tag">Tarix va falsafa</span><strong>Temur tuzuklari</strong><em>Amir Temur</em></div>
+        <div class="info"><h3>Temur tuzuklari</h3><p class="author">Amir Temur</p>
+          <div class="row"><span class="price">50 000 so‘m</span><button class="buy" type="button" data-book="Temur tuzuklari">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="60000" data-title="qutadg‘u bilig" data-author="yusuf xos hojib">
+        <div class="cover" style="--c1:#2b2d42;--c2:#6c6f9e"><span class="cv-tag">Tarix va falsafa</span><strong>Qutadg‘u bilig</strong><em>Yusuf Xos Hojib</em></div>
+        <div class="info"><h3>Qutadg‘u bilig</h3><p class="author">Yusuf Xos Hojib</p>
+          <div class="row"><span class="price">60 000 so‘m</span><button class="buy" type="button" data-book="Qutadg‘u bilig">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="90000" data-title="xamsa" data-author="alisher navoiy">
+        <div class="cover" style="--c1:#5a1e1e;--c2:#b5533c"><span class="cv-tag">Tarix va falsafa</span><strong>Xamsa</strong><em>Alisher Navoiy</em></div>
+        <div class="info"><h3>Xamsa</h3><p class="author">Alisher Navoiy</p>
+          <div class="row"><span class="price">90 000 so‘m</span><button class="buy" type="button" data-book="Xamsa">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="110000" data-title="sapiens" data-author="yuval noy xarari">
+        <div class="cover" style="--c1:#1f4037;--c2:#6a994e"><span class="cv-tag">Tarix va falsafa</span><strong>Sapiens</strong><em>Yuval Noy Xarari</em></div>
+        <div class="info"><h3>Sapiens</h3><p class="author">Yuval Noy Xarari</p>
+          <div class="row"><span class="price">110 000 so‘m</span><button class="buy" type="button" data-book="Sapiens">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="38000" data-title="qobusnoma" data-author="kaykovus">
+        <div class="cover" style="--c1:#4a3416;--c2:#a8742f"><span class="cv-tag">Tarix va falsafa</span><strong>Qobusnoma</strong><em>Kaykovus</em></div>
+        <div class="info"><h3>Qobusnoma</h3><p class="author">Kaykovus</p>
+          <div class="row"><span class="price">38 000 so‘m</span><button class="buy" type="button" data-book="Qobusnoma">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="52000" data-title="mantiq ut-tayr" data-author="alisher navoiy">
+        <div class="cover" style="--c1:#2b2d42;--c2:#6c6f9e"><span class="cv-tag">Tarix va falsafa</span><strong>Mantiq ut-tayr</strong><em>Alisher Navoiy</em></div>
+        <div class="info"><h3>Mantiq ut-tayr</h3><p class="author">Alisher Navoiy</p>
+          <div class="row"><span class="price">52 000 so‘m</span><button class="buy" type="button" data-book="Mantiq ut-tayr">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="120000" data-title="tib qonunlari" data-author="abu ali ibn sino">
+        <div class="cover" style="--c1:#5a1e1e;--c2:#b5533c"><span class="cv-tag">Tarix va falsafa</span><strong>Tib qonunlari</strong><em>Abu Ali ibn Sino</em></div>
+        <div class="info"><h3>Tib qonunlari</h3><p class="author">Abu Ali ibn Sino</p>
+          <div class="row"><span class="price">120 000 so‘m</span><button class="buy" type="button" data-book="Tib qonunlari">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="100000" data-title="shohnoma" data-author="abulqosim firdavsiy">
+        <div class="cover" style="--c1:#1f4037;--c2:#6a994e"><span class="cv-tag">Tarix va falsafa</span><strong>Shohnoma</strong><em>Abulqosim Firdavsiy</em></div>
+        <div class="info"><h3>Shohnoma</h3><p class="author">Abulqosim Firdavsiy</p>
+          <div class="row"><span class="price">100 000 so‘m</span><button class="buy" type="button" data-book="Shohnoma">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Tarix va falsafa" data-price="95000" data-title="muqaddima" data-author="ibn xaldun">
+        <div class="cover" style="--c1:#4a3416;--c2:#a8742f"><span class="cv-tag">Tarix va falsafa</span><strong>Muqaddima</strong><em>Ibn Xaldun</em></div>
+        <div class="info"><h3>Muqaddima</h3><p class="author">Ibn Xaldun</p>
+          <div class="row"><span class="price">95 000 so‘m</span><button class="buy" type="button" data-book="Muqaddima">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="68000" data-title="vaqtning qisqacha tarixi" data-author="stiven xoking">
+        <div class="cover" style="--c1:#03045e;--c2:#0077b6"><span class="cv-tag">Ilm-fan</span><strong>Vaqtning qisqacha tarixi</strong><em>Stiven Xoking</em></div>
+        <div class="info"><h3>Vaqtning qisqacha tarixi</h3><p class="author">Stiven Xoking</p>
+          <div class="row"><span class="price">68 000 so‘m</span><button class="buy" type="button" data-book="Vaqtning qisqacha tarixi">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="80000" data-title="kosmos" data-author="karl sagan">
+        <div class="cover" style="--c1:#10002b;--c2:#7b2cbf"><span class="cv-tag">Ilm-fan</span><strong>Kosmos</strong><em>Karl Sagan</em></div>
+        <div class="info"><h3>Kosmos</h3><p class="author">Karl Sagan</p>
+          <div class="row"><span class="price">80 000 so‘m</span><button class="buy" type="button" data-book="Kosmos">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="64000" data-title="biz nima uchun uxlaymiz" data-author="metyu uoker">
+        <div class="cover" style="--c1:#1b4332;--c2:#52b788"><span class="cv-tag">Ilm-fan</span><strong>Biz nima uchun uxlaymiz</strong><em>Metyu Uoker</em></div>
+        <div class="info"><h3>Biz nima uchun uxlaymiz</h3><p class="author">Metyu Uoker</p>
+          <div class="row"><span class="price">64 000 so‘m</span><button class="buy" type="button" data-book="Biz nima uchun uxlaymiz">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="70000" data-title="egoistik gen" data-author="richard dokins">
+        <div class="cover" style="--c1:#6a040f;--c2:#e85d04"><span class="cv-tag">Ilm-fan</span><strong>Egoistik gen</strong><em>Richard Dokins</em></div>
+        <div class="info"><h3>Egoistik gen</h3><p class="author">Richard Dokins</p>
+          <div class="row"><span class="price">70 000 so‘m</span><button class="buy" type="button" data-book="Egoistik gen">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="36000" data-title="qiziqarli fizika" data-author="yakov perelman">
+        <div class="cover" style="--c1:#03045e;--c2:#0077b6"><span class="cv-tag">Ilm-fan</span><strong>Qiziqarli fizika</strong><em>Yakov Perelman</em></div>
+        <div class="info"><h3>Qiziqarli fizika</h3><p class="author">Yakov Perelman</p>
+          <div class="row"><span class="price">36 000 so‘m</span><button class="buy" type="button" data-book="Qiziqarli fizika">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="34000" data-title="qiziqarli algebra" data-author="yakov perelman">
+        <div class="cover" style="--c1:#10002b;--c2:#7b2cbf"><span class="cv-tag">Ilm-fan</span><strong>Qiziqarli algebra</strong><em>Yakov Perelman</em></div>
+        <div class="info"><h3>Qiziqarli algebra</h3><p class="author">Yakov Perelman</p>
+          <div class="row"><span class="price">34 000 so‘m</span><button class="buy" type="button" data-book="Qiziqarli algebra">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="34000" data-title="qiziqarli geometriya" data-author="yakov perelman">
+        <div class="cover" style="--c1:#1b4332;--c2:#52b788"><span class="cv-tag">Ilm-fan</span><strong>Qiziqarli geometriya</strong><em>Yakov Perelman</em></div>
+        <div class="info"><h3>Qiziqarli geometriya</h3><p class="author">Yakov Perelman</p>
+          <div class="row"><span class="price">34 000 so‘m</span><button class="buy" type="button" data-book="Qiziqarli geometriya">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="85000" data-title="essential grammar in use" data-author="raymond merfi">
+        <div class="cover" style="--c1:#6a040f;--c2:#e85d04"><span class="cv-tag">Ilm-fan</span><strong>Essential Grammar in Use</strong><em>Raymond Merfi</em></div>
+        <div class="info"><h3>Essential Grammar in Use</h3><p class="author">Raymond Merfi</p>
+          <div class="row"><span class="price">85 000 so‘m</span><button class="buy" type="button" data-book="Essential Grammar in Use">Buyurtma</button></div></div>
+      </article>
+      <article class="book" data-cat="Ilm-fan" data-price="72000" data-title="python dasturlash asoslari" data-author="jamoaviy muallif">
+        <div class="cover" style="--c1:#03045e;--c2:#0077b6"><span class="cv-tag">Ilm-fan</span><strong>Python dasturlash asoslari</strong><em>Jamoaviy muallif</em></div>
+        <div class="info"><h3>Python dasturlash asoslari</h3><p class="author">Jamoaviy muallif</p>
+          <div class="row"><span class="price">72 000 so‘m</span><button class="buy" type="button" data-book="Python dasturlash asoslari">Buyurtma</button></div></div>
+      </article>
+    </div>
+    <p class="empty" id="empty" hidden>Hech narsa topilmadi. Boshqa so‘z yozib ko‘ring yoki bo‘limni “Hammasi” ga o‘zgartiring.</p>
+  </div>
+</section>
+
+<section class="section alt" id="boglanish">
+  <div class="container">
+    <h2>Bog‘lanish</h2>
+    <p class="lead">Kitob buyurtma qilish yoki savol berish uchun biz bilan bog‘laning.</p>
+    <div class="contact">
+      <div class="cards">
+        <div class="ccard"><span>📞</span><div><b>Telefon</b><a data-fill="phone" href="#boglanish">+998 __ ___ __ __</a></div></div>
+        <div class="ccard"><span>✈️</span><div><b>Telegram</b><a data-fill="telegram" href="#boglanish">@kitob_olami</a></div></div>
+        <div class="ccard"><span>📍</span><div><b>Manzil</b><p data-fill="address">Manzil shu yerga yoziladi</p></div></div>
+        <div class="ccard"><span>🕘</span><div><b>Ish vaqti</b><p data-fill="hours">Har kuni, 09:00 – 20:00</p></div></div>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3>Xabar yuborish</h3>
+        <label>Ismingiz<input id="f-name" type="text" placeholder="Ismingizni yozing"></label>
+        <label>Telefon raqamingiz<input id="f-phone" type="tel" placeholder="+998 __ ___ __ __"></label>
+        <label>Xabar<textarea id="f-msg" rows="4" placeholder="Qaysi kitob kerak?"></textarea></label>
+        <button class="btn" type="submit">Yuborish</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container">© <span id="year"></span> Kitob Olami. Barcha huquqlar himoyalangan.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
